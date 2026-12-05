@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+sqlalchemy
+llama-index-core
+llama-index-llms-google-genai
+google-genai
+llama-index-embeddings-google-genai
